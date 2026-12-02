@@ -86,22 +86,24 @@ No time for 625 repos? Start with these 4, one per role. Add the rest when you f
 
 ## Contents
 
-- [Local inference](#local-inference) · 69<br><sub>[Inference engines and servers](#inference-engines-and-servers) · [Apple Silicon and MLX](#apple-silicon-and-mlx) · [Local model apps and kits](#local-model-apps-and-kits)</sub>
-- [Serving and efficiency](#serving-and-efficiency) · 25<br><sub>[Quantization and compression](#quantization-and-compression) · [Kernels, decoding and GPUs](#kernels-decoding-and-gpus)</sub>
-- [Gateways and routing](#gateways-and-routing) · 34<br><sub>[LLM gateways](#llm-gateways) · [Model routers](#model-routers) · [Coding-agent provider proxies](#coding-agent-provider-proxies)</sub>
-- [Open models](#open-models) · 46<br><sub>[Language and reasoning models](#language-and-reasoning-models) · [Vision-language and omni models](#vision-language-and-omni-models) · [Model hubs and free APIs](#model-hubs-and-free-apis)</sub>
-- [System One decision models](#system-one-decision-models) · 32<br><sub>[Built with Jev](#built-with-jev) · [Open decision models](#open-decision-models) · [SDKs, guides and lists](#sdks-guides-and-lists)</sub>
-- [Training and fine-tuning](#training-and-fine-tuning) · 46<br><sub>[Fine-tuning toolkits](#fine-tuning-toolkits) · [RL and post-training](#rl-and-post-training) · [LLMs from scratch](#llms-from-scratch)</sub>
-- [SDKs and ML frameworks](#sdks-and-ml-frameworks) · 45<br><sub>[API clients and LLM CLIs](#api-clients-and-llm-clis) · [ML frameworks and model tools](#ml-frameworks-and-model-tools)</sub>
-- [Computer vision](#computer-vision) · 132<br><sub>[Detection and segmentation](#detection-and-segmentation) · [Object and point tracking](#object-and-point-tracking) · [Face detection and recognition](#face-detection-and-recognition) · [Pose, hands, eyes and gestures](#pose-hands-eyes-and-gestures) · [Vision libraries and lists](#vision-libraries-and-lists)</sub>
-- [3D and spatial AI](#3d-and-spatial-ai) · 42<br><sub>[Gaussian splatting and NeRF](#gaussian-splatting-and-nerf) · [3D reconstruction and SLAM](#3d-reconstruction-and-slam)</sub>
-- [Video understanding](#video-understanding) · 45<br><sub>[Video LLMs and long video](#video-llms-and-long-video) · [Action recognition and datasets](#action-recognition-and-datasets)</sub>
-- [Robotics and driving](#robotics-and-driving) · 22<br><sub>[Robot learning and embodied AI](#robot-learning-and-embodied-ai) · [Self-driving and driver assistance](#self-driving-and-driver-assistance)</sub>
-- [Machine learning foundations](#machine-learning-foundations) · 87<br><sub>[Classic ML, NLP and graphs](#classic-ml-nlp-and-graphs) · [Bayesian methods and optimization](#bayesian-methods-and-optimization) · [ML and data science courses](#ml-and-data-science-courses)</sub>
+- [Local inference](#local-inference) · 69 · AI OS 4/5<br><sub>[Inference engines and servers](#inference-engines-and-servers) · [Apple Silicon and MLX](#apple-silicon-and-mlx) · [Local model apps and kits](#local-model-apps-and-kits)</sub>
+- [Serving and efficiency](#serving-and-efficiency) · 25 · AI OS 2/5<br><sub>[Quantization and compression](#quantization-and-compression) · [Kernels, decoding and GPUs](#kernels-decoding-and-gpus)</sub>
+- [Gateways and routing](#gateways-and-routing) · 34 · AI OS 5/5<br><sub>[LLM gateways](#llm-gateways) · [Model routers](#model-routers) · [Coding-agent provider proxies](#coding-agent-provider-proxies)</sub>
+- [Open models](#open-models) · 46 · AI OS 3/5<br><sub>[Language and reasoning models](#language-and-reasoning-models) · [Vision-language and omni models](#vision-language-and-omni-models) · [Model hubs and free APIs](#model-hubs-and-free-apis)</sub>
+- [System One decision models](#system-one-decision-models) · 32 · AI OS 4/5<br><sub>[Built with Jev](#built-with-jev) · [Open decision models](#open-decision-models) · [SDKs, guides and lists](#sdks-guides-and-lists)</sub>
+- [Training and fine-tuning](#training-and-fine-tuning) · 46 · AI OS 2/5<br><sub>[Fine-tuning toolkits](#fine-tuning-toolkits) · [RL and post-training](#rl-and-post-training) · [LLMs from scratch](#llms-from-scratch)</sub>
+- [SDKs and ML frameworks](#sdks-and-ml-frameworks) · 45 · AI OS 3/5<br><sub>[API clients and LLM CLIs](#api-clients-and-llm-clis) · [ML frameworks and model tools](#ml-frameworks-and-model-tools)</sub>
+- [Computer vision](#computer-vision) · 132 · AI OS 2/5<br><sub>[Detection and segmentation](#detection-and-segmentation) · [Object and point tracking](#object-and-point-tracking) · [Face detection and recognition](#face-detection-and-recognition) · [Pose, hands, eyes and gestures](#pose-hands-eyes-and-gestures) · [Vision libraries and lists](#vision-libraries-and-lists)</sub>
+- [3D and spatial AI](#3d-and-spatial-ai) · 42 · AI OS 1/5<br><sub>[Gaussian splatting and NeRF](#gaussian-splatting-and-nerf) · [3D reconstruction and SLAM](#3d-reconstruction-and-slam)</sub>
+- [Video understanding](#video-understanding) · 45 · AI OS 2/5<br><sub>[Video LLMs and long video](#video-llms-and-long-video) · [Action recognition and datasets](#action-recognition-and-datasets)</sub>
+- [Robotics and driving](#robotics-and-driving) · 22 · AI OS 1/5<br><sub>[Robot learning and embodied AI](#robot-learning-and-embodied-ai) · [Self-driving and driver assistance](#self-driving-and-driver-assistance)</sub>
+- [Machine learning foundations](#machine-learning-foundations) · 87 · AI OS 2/5<br><sub>[Classic ML, NLP and graphs](#classic-ml-nlp-and-graphs) · [Bayesian methods and optimization](#bayesian-methods-and-optimization) · [ML and data science courses](#ml-and-data-science-courses)</sub>
 
 ## Local inference
 
 Run open models on your own hardware.
+
+**AI OS Rating 4/5 · Strong.** Local models keep private data at home.
 
 ### Inference engines and servers
 
@@ -187,6 +189,8 @@ Run open models on your own hardware.
 
 From one GPU to a cluster, faster and smaller.
 
+**AI OS Rating 2/5 · Niche.** Cluster serving is beyond a home AI OS.
+
 ### Quantization and compression
 
 - **[Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer)** `★ 5.6k` · **Top pick.** Library of model optimization techniques such as quantization, distillation and pruning.
@@ -223,6 +227,8 @@ From one GPU to a cluster, faster and smaller.
 ## Gateways and routing
 
 One endpoint for many providers, with keys, budgets and routing.
+
+**AI OS Rating 5/5 · Core.** One endpoint with budgets and routing, OpenRouter today.
 
 ### LLM gateways
 
@@ -272,6 +278,8 @@ One endpoint for many providers, with keys, budgets and routing.
 ## Open models
 
 Weights, families and model cards worth knowing.
+
+**AI OS Rating 3/5 · Useful.** Good to know, chosen per task.
 
 ### Language and reasoning models
 
@@ -334,6 +342,8 @@ Weights, families and model cards worth knowing.
 
 Fast typed decisions instead of chat: Jev, Laya and friends.
 
+**AI OS Rating 4/5 · Strong.** Fast typed decisions for routing and checks.
+
 ### Built with Jev
 
 - **[jev-shell-history](https://github.com/mrnugget/jev-shell-history)** `★ 121` · Fish-style zsh history autosuggestions ranked by the Jev decision model.
@@ -380,6 +390,8 @@ Fast typed decisions instead of chat: Jev, Laya and friends.
 ## Training and fine-tuning
 
 Make a model yours.
+
+**AI OS Rating 2/5 · Niche.** Fine-tuning is rarely worth it for a personal OS.
 
 ### Fine-tuning toolkits
 
@@ -442,6 +454,8 @@ Make a model yours.
 
 Model API clients, LLM CLIs and the core ML frameworks.
 
+**AI OS Rating 3/5 · Useful.** API clients and CLIs for scripts.
+
 ### API clients and LLM CLIs
 
 - **[openai-python](https://github.com/openai/openai-python)** `★ 32.2k` · **Top pick.** Official Python library for the OpenAI API.
@@ -498,6 +512,8 @@ Model API clients, LLM CLIs and the core ML frameworks.
 ## Computer vision
 
 Models that detect, track, recognize and segment.
+
+**AI OS Rating 2/5 · Niche.** Specialist models, rarely needed.
 
 ### Detection and segmentation
 
@@ -652,6 +668,8 @@ Models that detect, track, recognize and segment.
 
 From photos to 3D scenes and back.
 
+**AI OS Rating 1/5 · Elsewhere.** 3D scene models are outside the AI OS core.
+
 ### Gaussian splatting and NeRF
 
 - **[awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting)** `★ 9k` · **Top pick.** Curated list of papers and resources on 3D Gaussian Splatting.
@@ -705,6 +723,8 @@ From photos to 3D scenes and back.
 ## Video understanding
 
 Models that watch and explain video.
+
+**AI OS Rating 2/5 · Niche.** Useful for content review, not daily.
 
 ### Video LLMs and long video
 
@@ -763,6 +783,8 @@ Models that watch and explain video.
 
 AI that moves in the physical world.
 
+**AI OS Rating 1/5 · Elsewhere.** Physical AI is a different field.
+
 ### Robot learning and embodied AI
 
 - **[openpi](https://github.com/Physical-Intelligence/openpi)** `★ 14.7k` · **Top pick.** Open-source vision-language-action models and packages for robotics from Physical Intelligence.
@@ -796,6 +818,8 @@ AI that moves in the physical world.
 ## Machine learning foundations
 
 Classic ML, probability and the courses behind modern AI.
+
+**AI OS Rating 2/5 · Niche.** Background knowledge.
 
 ### Classic ML, NLP and graphs
 
@@ -919,6 +943,7 @@ Every list comes from the same 7,226 starred repos, sorted by the job they do. E
 2. Public on GitHub and mostly open source; check each license before you build on it.
 3. One home per repo: the job it does best decides the section.
 4. Inside a section: top picks first, then by stars.
+5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
 Star counts as of 2026-11-16. 18 archived repos are left out.
 
