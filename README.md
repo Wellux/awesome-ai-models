@@ -3,7 +3,7 @@
   <img alt="Awesome AI Models: Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics." src=".github/assets/header-hell.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="634 repos" src="https://img.shields.io/badge/repos-634-1B8DBE?style=flat-square"> <img alt="12 categories" src="https://img.shields.io/badge/categories-12-1B8DBE?style=flat-square"> <img alt="5.3M stars combined" src="https://img.shields.io/badge/stars_combined-5.3M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-27" src="https://img.shields.io/badge/updated-2026--12--27-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="633 repos" src="https://img.shields.io/badge/repos-633-1B8DBE?style=flat-square"> <img alt="12 categories" src="https://img.shields.io/badge/categories-12-1B8DBE?style=flat-square"> <img alt="5.4M stars combined" src="https://img.shields.io/badge/stars_combined-5.4M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-28" src="https://img.shields.io/badge/updated-2026--12--28-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
 
 <h3 align="center">Run models where your data lives.</h3>
 
@@ -33,13 +33,13 @@ Everything below the agent: local inference engines, gateways and model routers,
 
 ## Start here
 
-No time for 634 repos? Start with these 4, one per role. Add the rest when you feel the gap.
+No time for 633 repos? Start with these 4, one per role. Add the rest when you feel the gap.
 
 | Role | Pick | Why |
 |:--|:--|:--|
-| **Run** | [ollama](https://github.com/ollama/ollama) `★ 191.5k` | Pull and run open models on your own machine with one command |
-| **Route** | [litellm](https://github.com/BerriAI/litellm) `★ 66.2k` | One OpenAI-format API for 100+ providers with budgets and cost logs |
-| **Fine-tune** | [unsloth](https://github.com/unslothai/unsloth) `★ 85.4k` | Local UI to train and run LLMs and diffusion models with less memory |
+| **Run** | [ollama](https://github.com/ollama/ollama) `★ 191.6k` | Pull and run open models on your own machine with one command |
+| **Route** | [litellm](https://github.com/BerriAI/litellm) `★ 66.3k` | One OpenAI-format API for 100+ providers with budgets and cost logs |
+| **Fine-tune** | [unsloth](https://github.com/unslothai/unsloth) `★ 85.5k` | Local UI to train and run LLMs and diffusion models with less memory |
 | **Learn** | [nanochat](https://github.com/karpathy/nanochat) `★ 61.6k` | Build a small ChatGPT end to end for about $100 to see how it works |
 
 <picture>
@@ -58,7 +58,7 @@ No time for 634 repos? Start with these 4, one per role. Add the rest when you f
 - [SDKs and ML frameworks](#sdks-and-ml-frameworks) · 44 · AI OS 3/5<br><sub>[API clients and LLM CLIs](#api-clients-and-llm-clis) · [ML frameworks and model tools](#ml-frameworks-and-model-tools)</sub>
 - [Computer vision](#computer-vision) · 132 · AI OS 2/5<br><sub>[Detection and segmentation](#detection-and-segmentation) · [Object and point tracking](#object-and-point-tracking) · [Face detection and recognition](#face-detection-and-recognition) · [Pose, hands, eyes and gestures](#pose-hands-eyes-and-gestures) · [Vision libraries and lists](#vision-libraries-and-lists)</sub>
 - [3D and spatial AI](#3d-and-spatial-ai) · 43 · AI OS 1/5<br><sub>[Gaussian splatting and NeRF](#gaussian-splatting-and-nerf) · [3D reconstruction and SLAM](#3d-reconstruction-and-slam)</sub>
-- [Video understanding](#video-understanding) · 45 · AI OS 2/5<br><sub>[Video LLMs and long video](#video-llms-and-long-video) · [Action recognition and datasets](#action-recognition-and-datasets)</sub>
+- [Video understanding](#video-understanding) · 44 · AI OS 2/5<br><sub>[Video LLMs and long video](#video-llms-and-long-video) · [Action recognition and datasets](#action-recognition-and-datasets)</sub>
 - [Robotics and driving](#robotics-and-driving) · 23 · AI OS 1/5<br><sub>[Robot learning and embodied AI](#robot-learning-and-embodied-ai) · [Self-driving and driver assistance](#self-driving-and-driver-assistance)</sub>
 - [Machine learning foundations](#machine-learning-foundations) · 88 · AI OS 2/5<br><sub>[Classic ML, NLP and graphs](#classic-ml-nlp-and-graphs) · [Bayesian methods and optimization](#bayesian-methods-and-optimization) · [ML and data science courses](#ml-and-data-science-courses)</sub>
 
@@ -70,15 +70,15 @@ Run open models on your own hardware.
 
 ### Inference engines and servers
 
-- **[ollama](https://github.com/ollama/ollama)** `★ 191.5k` · **Top pick.** Run open models locally with one command.
-- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** `★ 140.9k` · **Top pick.** LLM inference in C/C++ for running open models on your own machine.
+- **[ollama](https://github.com/ollama/ollama)** `★ 191.6k` · **Top pick.** Run open models locally with one command.
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** `★ 141k` · **Top pick.** LLM inference in C/C++ for running open models on your own machine.
 - **[vllm](https://github.com/vllm-project/vllm)** `★ 99.7k` · High-throughput model serving.
-- **[Strata](https://github.com/Niko1221/Strata)** `★ 69.8k` · Inference engine for running Qwen on consumer hardware, with one-click Windows and Linux installs.
+- **[Strata](https://github.com/Niko1221/Strata)** `★ 70.4k` · Inference engine for running Qwen on consumer hardware, with one-click Windows and Linux installs.
 - **[LocalAI](https://github.com/mudler/LocalAI)** `★ 51.2k` · Drop-in local replacement for the OpenAI API.
 - **[exo](https://github.com/exo-explore/exo)** `★ 49k` · Pools devices on a network to run large AI models locally.
-- **[microsoft/BitNet](https://github.com/microsoft/BitNet)** `★ 43k` · Official C++ inference framework for 1-bit LLMs.
+- **[microsoft/BitNet](https://github.com/microsoft/BitNet)** `★ 43.1k` · Official C++ inference framework for 1-bit LLMs.
 - **[llamafile](https://github.com/mozilla-ai/llamafile)** `★ 27k` · Distributes and runs LLMs from a single file.
-- **[magnitude](https://github.com/magnitudedev/magnitude)** `★ 25.5k` · Inference engine that tunes its kernels on your hardware to run each model as fast as possible.
+- **[magnitude](https://github.com/magnitudedev/magnitude)** `★ 25.7k` · Inference engine that tunes its kernels on your hardware to run each model as fast as possible.
 - **[ds4](https://github.com/antirez/ds4)** `★ 25.3k` · Local inference engine for DeepSeek 4 Flash and Pro on Metal, CUDA and ROCm.
 - **[mlc-llm](https://github.com/mlc-ai/mlc-llm)** `★ 23.7k` · LLM deployment engine built on machine learning compilation.
 - **[web-llm](https://github.com/mlc-ai/web-llm)** `★ 19.5k` · Engine that runs LLMs inside the browser.
@@ -98,17 +98,17 @@ Run open models on your own hardware.
 - **[ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** `★ 3.7k` · Fork of llama.cpp with extra quantization types and improved performance.
 - **[sie](https://github.com/superlinked/sie)** `★ 3.6k` · Self-hosted inference server and cluster for embeddings, reranking, OCR and other agent models.
 - **[recipes](https://github.com/vllm-project/recipes)** `★ 1.1k` · Common recipes for running vLLM.
-- **[PS5LM](https://github.com/cobanov/PS5LM)** `★ 950` · Port of llama.cpp that runs GGUF models natively on a jailbroken PS5.
-- **[janas](https://github.com/prabanta-dev/janas)** `★ 816` · Pure C inference engine for running GGUF LLMs larger than RAM on CPU or GPU.
+- **[PS5LM](https://github.com/cobanov/PS5LM)** `★ 953` · Port of llama.cpp that runs GGUF models natively on a jailbroken PS5.
+- **[janas](https://github.com/prabanta-dev/janas)** `★ 822` · Pure C inference engine for running GGUF LLMs larger than RAM on CPU or GPU.
 - **[OpenArc](https://github.com/SearchSavior/OpenArc)** `★ 556` · Serves LLMs, VLMs, speech and embedding models over OpenAI endpoints on Intel devices.
-- **[mlxcel](https://github.com/lablup/mlxcel)** `★ 514` · High-performance inference for LLMs, VLMs, embeddings and audio on Apple Silicon, CUDA and ROCm.
-- **[qxotic](https://github.com/qxoticai/qxotic)** `★ 228` · Java AI runtime on GraalVM with CUDA, speech recognition and embeddings.
+- **[mlxcel](https://github.com/lablup/mlxcel)** `★ 515` · High-performance inference for LLMs, VLMs, embeddings and audio on Apple Silicon, CUDA and ROCm.
+- **[qxotic](https://github.com/qxoticai/qxotic)** `★ 229` · Java AI runtime on GraalVM with CUDA, speech recognition and embeddings.
 - **[VindexLLM](https://github.com/tinyBigGAMES/VindexLLM)** `★ 79` · LLM inference engine in pure Delphi that runs GGUF models on the GPU via Vulkan compute shaders.
 
 ### Apple Silicon and MLX
 
 - **[mlx-lm](https://github.com/ml-explore/mlx-lm)** `★ 8.1k` · **Top pick.** Runs LLMs on Apple silicon with MLX.
-- **[mlx](https://github.com/ml-explore/mlx)** `★ 29.6k` · Array framework for machine learning on Apple silicon.
+- **[mlx](https://github.com/ml-explore/mlx)** `★ 29.7k` · Array framework for machine learning on Apple silicon.
 - **[omlx](https://github.com/jundot/omlx)** `★ 26.4k` · Apple Silicon LLM inference server with continuous batching and SSD caching.
 - **[ml-stable-diffusion](https://github.com/apple-aiml-research/ml-stable-diffusion)** `★ 18k` · Stable Diffusion running on Apple Silicon through Core ML.
 - **[mlx-examples](https://github.com/ml-explore/mlx-examples)** `★ 9.1k` · Example projects built with the MLX framework.
@@ -126,7 +126,7 @@ Run open models on your own hardware.
 - **[mlx-engine](https://github.com/lmstudio-ai/mlx-engine)** `★ 1.2k` · Apple MLX engine used by LM Studio.
 - **[mlxstudio](https://github.com/jjang-ai/mlxstudio)** `★ 1k` · All-in-one MLX engine and app for running LLMs on a Mac.
 - **[mlx-bitnet](https://github.com/exo-explore/mlx-bitnet)** `★ 309` · Runs 1.58-bit LLMs on Apple Silicon with the MLX framework.
-- **[inferd](https://github.com/Incept5-AI/inferd)** `★ 127` · Native Apple Silicon inference engine serving many agents at once with paged KV caching.
+- **[inferd](https://github.com/Incept5-AI/inferd)** `★ 129` · Native Apple Silicon inference engine serving many agents at once with paged KV caching.
 - **[mlx-router](https://github.com/henrybravo/mlx-router)** `★ 8` · OpenAI-compatible inference server for Apple Silicon that hot-swaps between MLX models.
 
 ### Local model apps and kits
@@ -146,7 +146,7 @@ Run open models on your own hardware.
 - **[PortableLM](https://github.com/orailnoor/PortableLM)** `★ 188` · Air-gapped local AI environment that runs from a USB drive or portable SSD.
 - **[omarchy-local-ai](https://github.com/omacom/omarchy-local-ai)** `★ 69` · Catalog of local models for agent use on Omarchy.
 - **[awesome-local-ai](https://github.com/boxabirds/awesome-local-ai)** `★ 65` · Configurations for getting the most out of local AI setups.
-- **[Survival-pack](https://github.com/AgriciDaniel/Survival-pack)** `★ 26` · Offline kit that sets up local models, offline Wikipedia and voice with one script.
+- **[Survival-pack](https://github.com/AgriciDaniel/Survival-pack)** `★ 27` · Offline kit that sets up local models, offline Wikipedia and voice with one script.
 - **[Keys-Setup-Autonomous-Self-Improving-Local-Inference-Stack](https://github.com/drowzeys/Keys-Setup-Autonomous-Self-Improving-Local-Inference-Stack)** `★ 24` · Recipe for a self-improving local inference stack on DGX Spark machines with routing and LoRA.
 
 <sub><a href="#contents">back to contents</a></sub>
@@ -172,11 +172,11 @@ From one GPU to a cluster, faster and smaller.
 ### Kernels, decoding and GPUs
 
 - **[ml-engineering](https://github.com/stas00/ml-engineering)** `★ 19.9k` · **Top pick.** Open book on machine learning engineering covering GPUs, debugging, training and inference.
-- **[gpu-unlock](https://github.com/Zagitta/gpu-unlock)** `★ 24.9k` · Tool that claims up to 2x FP16, BF16 and TF32 tensor throughput on GeForce 20, 30 and 40 cards.
+- **[gpu-unlock](https://github.com/Zagitta/gpu-unlock)** `★ 25k` · Tool that claims up to 2x FP16, BF16 and TF32 tensor throughput on GeForce 20, 30 and 40 cards.
 - **[DeepEP](https://github.com/deepseek-ai/DeepEP)** `★ 10.6k` · Efficient expert-parallel communication library for GPUs.
 - **[DeepGEMM](https://github.com/deepseek-ai/DeepGEMM)** `★ 9.3k` · Clean and efficient BLAS kernel library for GPUs.
 - **[GPTCache](https://github.com/zilliztech/GPTCache)** `★ 8.2k` · Semantic cache for LLMs, integrated with LangChain and llama_index.
-- **[open-infra-index](https://github.com/deepseek-ai/open-infra-index)** `★ 8.2k` · Index of production-tested AI infrastructure tools from DeepSeek.
+- **[open-infra-index](https://github.com/deepseek-ai/open-infra-index)** `★ 8.1k` · Index of production-tested AI infrastructure tools from DeepSeek.
 - **[gpu-perf-engineering-resources](https://github.com/wafer-ai/gpu-perf-engineering-resources)** `★ 4.6k` · Curated resources for learning AI performance engineering, from GPU basics to production inference.
 - **[TransformerEngine](https://github.com/NVIDIA/TransformerEngine)** `★ 3.6k` · Library that accelerates Transformer models on NVIDIA GPUs, including FP8 and FP4 precision.
 - **[ai-performance-engineering](https://github.com/cfregly/ai-performance-engineering)** `★ 2.3k` · Code and labs for O'Reilly's AI Systems Performance Engineering: GPUs, training and inference.
@@ -185,7 +185,7 @@ From one GPU to a cluster, faster and smaller.
 - **[OpenDLSS-NR](https://github.com/maanHimself/OpenDLSS-NR)** `★ 1.1k` · Vulkan reimplementation of NVIDIA's DLSS neural rendering network, bit-exact to the original.
 - **[speculators](https://github.com/vllm-project/speculators)** `★ 1.1k` · Library for building, evaluating and storing speculative decoding algorithms for vLLM.
 - **[mlx-dspark](https://github.com/ARahim3/mlx-dspark)** `★ 825` · MLX port of DSpark and DFlash speculative decoding for faster, lossless LLM decoding on Macs.
-- **[llama-benchy](https://github.com/eugr/llama-benchy)** `★ 798` · Benchmarks speed of any OpenAI-compatible LLM endpoint in the style of llama-bench.
+- **[llama-benchy](https://github.com/eugr/llama-benchy)** `★ 799` · Benchmarks speed of any OpenAI-compatible LLM endpoint in the style of llama-bench.
 - **[llm-inference-handbook](https://github.com/modular/llm-inference-handbook)** `★ 520` · Handbook covering LLM inference, from optimization to infrastructure.
 - **[metal2vk](https://github.com/joshuaswarren/metal2vk)** `★ 75` · Translates Metal GPU kernels of local AI engines such as mlx-lm and uzu to Vulkan for Linux.
 
@@ -199,12 +199,12 @@ One endpoint for many providers, with keys, budgets and routing.
 
 ### LLM gateways
 
-- **[litellm](https://github.com/BerriAI/litellm)** `★ 66.2k` · **Top pick.** One API for 100+ model providers, with budgets.
+- **[litellm](https://github.com/BerriAI/litellm)** `★ 66.3k` · **Top pick.** One API for 100+ model providers, with budgets.
 - **[gateway](https://github.com/Portkey-AI/gateway)** `★ 13.6k` · **Top pick.** AI gateway that routes to 1,600+ LLMs with built-in guardrails behind one API.
-- **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)** `★ 96.8k` · MIT-licensed AI gateway: one endpoint for 375 providers and more than 1,400 models.
+- **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)** `★ 97.1k` · MIT-licensed AI gateway: one endpoint for 375 providers and more than 1,400 models.
 - **[new-api](https://github.com/QuantumNous/new-api)** `★ 54.3k` · Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs and model routing.
 - **[one-api](https://github.com/songquanpeng/one-api)** `★ 37.6k` · LLM API management and distribution system that unifies many model providers behind one API.
-- **[experiential](https://github.com/experientiallabs/experiential)** `★ 26.3k` · Open-source zero-markup gateway for BYOK, self-hosted and marketplace models.
+- **[experiential](https://github.com/experientiallabs/experiential)** `★ 26.4k` · Open-source zero-markup gateway for BYOK, self-hosted and marketplace models.
 - **[bifrost](https://github.com/maximhq/bifrost)** `★ 10.7k` · Open-source gateway that serves LLMs, MCP servers and agents behind one OpenAI-compatible API.
 - **[ogx](https://github.com/ogx-ai/ogx)** `★ 8.5k` · Open agentic API server, formerly Llama Stack, with an OpenAI-compatible API for any model.
 - **[llm-gateway](https://github.com/mnfst/llm-gateway)** `★ 7.7k` · Open-source LLM gateway with bring-your-own-key support.
@@ -304,7 +304,7 @@ Weights, families and model cards worth knowing.
 - **[awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis)** `★ 7.1k` · Daily-updated directory of free LLM APIs with rate limits, base URLs and links to get keys.
 - **[no-cost-ai](https://github.com/zebbern/no-cost-ai)** `★ 2.5k` · List of 80+ free AI services for chat, image, video, voice and APIs.
 - **[awesome-openrouter](https://github.com/OpenRouterTeam/awesome-openrouter)** `★ 584` · Awesome list of apps that work with OpenRouter and its 300+ models.
-- **[paperswithcode](https://github.com/huggingface/paperswithcode)** `★ 403` · Code of the site that tracks trending AI research with code, datasets and leaderboards.
+- **[paperswithcode](https://github.com/huggingface/paperswithcode)** `★ 402` · Code of the site that tracks trending AI research with code, datasets and leaderboards.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -365,7 +365,7 @@ Make a model yours.
 
 ### Fine-tuning toolkits
 
-- **[unsloth](https://github.com/unslothai/unsloth)** `★ 85.4k` · **Top pick.** Fine-tune open models faster with less memory.
+- **[unsloth](https://github.com/unslothai/unsloth)** `★ 85.5k` · **Top pick.** Fine-tune open models faster with less memory.
 - **[LlamaFactory](https://github.com/hiyouga/LlamaFactory)** `★ 76.7k` · **Top pick.** Unified, efficient fine-tuning of more than 100 LLMs and VLMs.
 - **[peft](https://github.com/huggingface/peft)** `★ 22.1k` · Implements parameter-efficient fine-tuning such as LoRA for transformers and diffusion models.
 - **[ms-swift](https://github.com/modelscope/ms-swift)** `★ 16.4k` · Toolkit to train 600+ LLMs with PEFT or full parameters using CPT, SFT, DPO and GRPO.
@@ -380,7 +380,7 @@ Make a model yours.
 - **[voice_datasets](https://github.com/jim-schwoebel/voice_datasets)** `★ 2.3k` · Curated list of 95+ open-source datasets for voice and sound computing.
 - **[mlx-tune](https://github.com/ARahim3/mlx-tune)** `★ 1.5k` · Toolkit for fine-tuning LLMs on Macs with SFT, DPO and GRPO, plus vision, speech and OCR models.
 - **[text-to-lora](https://github.com/SakanaAI/text-to-lora)** `★ 1.4k` · Hypernetworks that adapt LLMs to a task from a text description alone.
-- **[liquid-finetune](https://github.com/Liquid4All/liquid-finetune)** `★ 263` · Full model customization repo for Liquid Foundation Models.
+- **[liquid-finetune](https://github.com/Liquid4All/liquid-finetune)** `★ 264` · Full model customization repo for Liquid Foundation Models.
 - **[brewery-ai](https://github.com/empero-org/brewery-ai)** `★ 220` · Console agent that guides beginners through fine-tuning AI models.
 - **[reusable-openai-fine-tune](https://github.com/disler/reusable-openai-fine-tune)** `★ 74` · Codebase for fine-tuning OpenAI models on your own data.
 
@@ -388,7 +388,7 @@ Make a model yours.
 
 - **[ART](https://github.com/OpenPipe/ART)** `★ 11k` · **Top pick.** Trains multi-step agents for real-world tasks using GRPO.
 - **[open-r1](https://github.com/huggingface/open-r1)** `★ 26.5k` · Fully open reproduction of DeepSeek-R1.
-- **[agent-lightning](https://github.com/microsoft/agent-lightning)** `★ 19.3k` · Trainer that uses reinforcement learning to optimize AI agents.
+- **[agent-lightning](https://github.com/microsoft/agent-lightning)** `★ 19.4k` · Trainer that uses reinforcement learning to optimize AI agents.
 - **[OpenRLHF](https://github.com/OpenRLHF/OpenRLHF)** `★ 10.2k` · Agentic RL framework on Ray covering PPO, DAPO and REINFORCE++.
 - **[verifiers](https://github.com/PrimeIntellect-ai/verifiers)** `★ 4.9k` · Library for building reinforcement-learning environments and evals.
 - **[OpenManus-RL](https://github.com/OpenManus/OpenManus-RL)** `★ 4.2k` · Live-streamed development of reinforcement learning tuning for LLM agents.
@@ -403,13 +403,13 @@ Make a model yours.
 - **[simple_GRPO](https://github.com/lsdefine/simple_GRPO)** `★ 1.7k` · Minimal GRPO implementation for reproducing R1-style LLM reasoning.
 - **[DanceGRPO](https://github.com/XueZeyue/DanceGRPO)** `★ 1.7k` · Official implementation of DanceGRPO, applying GRPO to visual generation.
 - **[MixGRPO](https://github.com/Tencent-Hunyuan/MixGRPO)** `★ 1.2k` · Research code that makes flow-based GRPO more efficient with mixed ODE-SDE sampling.
-- **[AgileRL](https://github.com/AgileRL/AgileRL)** `★ 976` · Post-training stack for LLMs with SFT, DPO and multi-turn agentic RL, plus RL for any problem.
+- **[AgileRL](https://github.com/AgileRL/AgileRL)** `★ 975` · Post-training stack for LLMs with SFT, DPO and multi-turn agentic RL, plus RL for any problem.
 - **[MLX-GRPO](https://github.com/Doriandarko/MLX-GRPO)** `★ 250` · Pure MLX training pipeline for fine-tuning LLMs with GRPO on Apple Silicon.
 - **[smoldataenvs-grpo-spark](https://github.com/PromtEngineer/smoldataenvs-grpo-spark)** `★ 26` · GRPO training of Qwen3.5-4B on open SmolDataEnvs RL environments using two DGX Sparks.
 
 ### LLMs from scratch
 
-- **[minimind](https://github.com/jingyaogong/minimind)** `★ 77.9k` · Trains a 64M-parameter language model from scratch in about two hours.
+- **[minimind](https://github.com/jingyaogong/minimind)** `★ 78k` · Trains a 64M-parameter language model from scratch in about two hours.
 - **[nanoGPT](https://github.com/karpathy/nanoGPT)** `★ 66k` · Simple, fast code for training and fine-tuning medium-sized GPT models.
 - **[nanochat](https://github.com/karpathy/nanochat)** `★ 61.6k` · Small ChatGPT-style model you can build for about $100.
 - **[happy-llm](https://github.com/datawhalechina/happy-llm)** `★ 35.5k` · Tutorial on building a large language model from scratch.
@@ -444,7 +444,7 @@ Model API clients, LLM CLIs and the core ML frameworks.
 - **[infiniteGPT](https://github.com/emmethalm/infiniteGPT)** `★ 737` · Python script for feeding text of any length into the OpenAI API.
 - **[ai-sdk-provider](https://github.com/OpenRouterTeam/ai-sdk-provider)** `★ 704` · OpenRouter provider for the Vercel AI SDK, giving access to hundreds of models.
 - **[TermGPT](https://github.com/Sentdex/TermGPT)** `★ 411` · Gives LLMs like GPT-4 the ability to plan and execute terminal commands.
-- **[openrouter-examples](https://github.com/OpenRouterTeam/openrouter-examples)** `★ 398` · Examples of integrating the OpenRouter API.
+- **[openrouter-examples](https://github.com/OpenRouterTeam/openrouter-examples)** `★ 397` · Examples of integrating the OpenRouter API.
 - **[llm-openrouter](https://github.com/simonw/llm-openrouter)** `★ 389` · Plugin for the LLM tool that adds models hosted by OpenRouter.
 - **[ask](https://github.com/kagisearch/ask)** `★ 282` · Bash script that queries AI models through OpenRouter and returns directly executable output.
 - **[tokentally](https://github.com/steipete/tokentally)** `★ 98` · Tiny library for LLM token counts and cost math.
@@ -507,7 +507,7 @@ Models that detect, track, recognize and segment.
 - **[Gaussian_YOLOv3](https://github.com/jwchoi384/Gaussian_YOLOv3)** `★ 670` · YOLOv3 detector that models localization uncertainty, aimed at autonomous driving (ICCV 2019).
 - **[hand_detection](https://github.com/molyswu/hand_detection)** `★ 292` · Steps and scripts to train an SSD hand detector with TensorFlow.
 - **[Claude-Vision-Object-Detection](https://github.com/Doriandarko/Claude-Vision-Object-Detection)** `★ 226` · Python tool that uses the Claude vision API to detect and visualize objects in images.
-- **[lotvulture](https://github.com/lotvulture/lotvulture)** `★ 205` · Detects parking lot occupancy from existing security cameras using on-device computer vision.
+- **[lotvulture](https://github.com/lotvulture/lotvulture)** `★ 206` · Detects parking lot occupancy from existing security cameras using on-device computer vision.
 
 ### Object and point tracking
 
@@ -515,7 +515,7 @@ Models that detect, track, recognize and segment.
 - **[Track-Anything](https://github.com/gaomingqi/Track-Anything)** `★ 7k` · Interactive video object tracking and segmentation built on Segment Anything.
 - **[ByteTrack](https://github.com/FoundationVision/ByteTrack)** `★ 6.9k` · Multi-object tracking that associates every detection box (ECCV 2022).
 - **[deep_sort](https://github.com/nwojke/deep_sort)** `★ 6.2k` · Simple online realtime tracking with a deep association metric.
-- **[co-tracker](https://github.com/facebookresearch/co-tracker)** `★ 5.2k` · Model for tracking any point of a video.
+- **[co-tracker](https://github.com/facebookresearch/co-tracker)** `★ 5.3k` · Model for tracking any point of a video.
 - **[pysot](https://github.com/STVIR/pysot)** `★ 4.6k` · SenseTime research platform for single object tracking, with SiamRPN and SiamMask.
 - **[sort](https://github.com/abewley/sort)** `★ 4.4k` · Simple online and realtime tracker for multiple objects in video.
 - **[FairMOT](https://github.com/ifzhang/FairMOT)** `★ 4.2k` · Multi-object tracker that jointly handles detection and re-identification.
@@ -570,10 +570,10 @@ Models that detect, track, recognize and segment.
 
 ### Pose, hands, eyes and gestures
 
-- **[mediapipe](https://github.com/google-ai-edge/mediapipe)** `★ 38.3k` · **Top pick.** Cross-platform ML solutions for vision and audio on live and streaming media.
+- **[mediapipe](https://github.com/google-ai-edge/mediapipe)** `★ 38.4k` · **Top pick.** Cross-platform ML solutions for vision and audio on live and streaming media.
 - **[openpose](https://github.com/CMU-Perceptual-Computing-Lab/openpose)** `★ 34.7k` · Real-time multi-person keypoint detection for body, face, hands and feet.
 - **[AlphaPose](https://github.com/MVIG-SJTU/AlphaPose)** `★ 8.6k` · Real-time, accurate full-body multi-person pose estimation and tracking system.
-- **[mmpose](https://github.com/open-mmlab/mmpose)** `★ 8.1k` · OpenMMLab toolbox and benchmark for pose estimation.
+- **[mmpose](https://github.com/open-mmlab/mmpose)** `★ 8.2k` · OpenMMLab toolbox and benchmark for pose estimation.
 - **[kalidokit](https://github.com/yeemachine/kalidokit)** `★ 5.8k` · Blendshape and kinematics calculator for MediaPipe face, eye, pose and finger tracking.
 - **[opentrack](https://github.com/opentrack/opentrack)** `★ 5.4k` · Head tracking software for Windows, Linux and macOS.
 - **[Realtime_Multi-Person_Pose_Estimation](https://github.com/ZheC/Realtime_Multi-Person_Pose_Estimation)** `★ 5.1k` · Code for the CVPR 2017 oral on realtime multi-person pose estimation.
@@ -590,7 +590,7 @@ Models that detect, track, recognize and segment.
 - **[barehands](https://github.com/jaredrhod/barehands)** `★ 1.2k` · Webcam hand-tracking interface for moving things on screen and controlling your AI.
 - **[GazeCapture](https://github.com/CSAILVision/GazeCapture)** `★ 1.1k` · Eye tracking dataset and code from the Eye Tracking for Everyone project.
 - **[eyeLike](https://github.com/trishume/eyeLike)** `★ 1k` · Webcam-based pupil tracking implementation using OpenCV.
-- **[Gesture-Controlled-Virtual-Mouse](https://github.com/Viral-Doshi/Gesture-Controlled-Virtual-Mouse)** `★ 892` · Controls the computer with hand gestures and voice commands using MediaPipe and OpenCV.
+- **[Gesture-Controlled-Virtual-Mouse](https://github.com/Viral-Doshi/Gesture-Controlled-Virtual-Mouse)** `★ 893` · Controls the computer with hand gestures and voice commands using MediaPipe and OpenCV.
 - **[hand-gesture-recognition-using-mediapipe](https://github.com/Kazuhito00/hand-gesture-recognition-using-mediapipe)** `★ 782` · Recognizes hand signs and finger gestures from MediaPipe hand keypoints with a small MLP.
 - **[Mediapipe-VR-Fullbody-Tracking](https://github.com/ju1ce/Mediapipe-VR-Fullbody-Tracking)** `★ 612` · Full-body tracking for VR from a single camera using MediaPipe.
 - **[nuitrack-sdk](https://github.com/3DiVi/nuitrack-sdk)** `★ 564` · 3D tracking middleware for skeleton and pose tracking with depth cameras such as Kinect.
@@ -598,7 +598,7 @@ Models that detect, track, recognize and segment.
 - **[Jarvis-CV](https://github.com/Suryansh777777/Jarvis-CV)** `★ 130` · Browser AR HUD in JARVIS style with MediaPipe gesture control, built with Next.js and Three.js.
 - **[EyeTrackKit](https://github.com/ukitomato/EyeTrackKit)** `★ 96` · iOS framework for eye tracking on iPhone using ARKit.
 - **[jarvis](https://github.com/ishaan1013/jarvis)** `★ 59` · Gesture-controlled 3D hologram built with OpenCV, MediaPipe hand tracking and three.js.
-- **[iron-interface](https://github.com/collidingScopes/iron-interface)** `★ 43` · Three.js particle visualization steered by MediaPipe hand tracking and voice commands.
+- **[iron-interface](https://github.com/collidingScopes/iron-interface)** `★ 44` · Three.js particle visualization steered by MediaPipe hand tracking and voice commands.
 - **[kine-ui](https://github.com/Open-Dev-Society/kine-ui)** `★ 40` · React UI component library with real-time hand gesture tracking built on MediaPipe.
 - **[HandMouse](https://github.com/rustielin/HandMouse)** `★ 13` · Controls a PC with hand movement and finger gestures.
 - **[iPlanes-InteractivePlanes](https://github.com/kushalchaudhari21/iPlanes-InteractivePlanes)** `★ 8` · Computer-vision project that turns any projected surface into a touchscreen-like interface.
@@ -622,7 +622,7 @@ Models that detect, track, recognize and segment.
 - **[cvzone](https://github.com/cvzone/cvzone)** `★ 1.3k` · Computer vision package that makes image processing and AI functions easy to run on OpenCV.
 - **[diffvg](https://github.com/BachiLi/diffvg)** `★ 1.3k` · Differentiable rasterizer for vector graphics.
 - **[ComputerVision](https://github.com/niconielsen32/ComputerVision)** `★ 1.2k` · Notebooks and example code for computer vision.
-- **[Change-Detection-Review](https://github.com/MinZHANG-WHU/Change-Detection-Review)** `★ 909` · Review of change detection methods with code and open datasets for deep learning.
+- **[Change-Detection-Review](https://github.com/MinZHANG-WHU/Change-Detection-Review)** `★ 910` · Review of change detection methods with code and open datasets for deep learning.
 - **[awesome-mediapipe](https://github.com/mgyong/awesome-mediapipe)** `★ 743` · Curated list of MediaPipe code examples, libraries and software.
 - **[xrblocks](https://github.com/google/xrblocks)** `★ 552` · Google library on three.js and WebXR for prototyping AI plus XR apps with Gemini and hand tracking.
 - **[glasses](https://github.com/FrancescoSaverioZuppichini/glasses)** `★ 450` · Library of neural networks for computer vision.
@@ -684,8 +684,8 @@ From photos to 3D scenes and back.
 - **[MinkowskiEngine](https://github.com/NVIDIA/MinkowskiEngine)** `★ 3k` · Neural network library for high-dimensional sparse tensors, used for 3D and 4D vision.
 - **[Low-Cost-Mocap](https://github.com/jyjblrd/Low-Cost-Mocap)** `★ 2.7k` · Low-cost motion capture system for room-scale tracking.
 - **[4D-Humans](https://github.com/shubham-goel/4D-Humans)** `★ 1.8k` · Reconstructs and tracks humans with transformers.
-- **[aha-3d](https://github.com/KevinXu02/aha-3d)** `★ 758` · Reconstructs indoor videos as editable Blender scenes, with a coding agent authoring the room.
-- **[HoloPart](https://github.com/VAST-AI-Research/HoloPart)** `★ 684` · Segments and generates editable 3D object parts from models of object shapes.
+- **[aha-3d](https://github.com/KevinXu02/aha-3d)** `★ 762` · Reconstructs indoor videos as editable Blender scenes, with a coding agent authoring the room.
+- **[HoloPart](https://github.com/VAST-AI-Research/HoloPart)** `★ 685` · Segments and generates editable 3D object parts from models of object shapes.
 - **[pose-convention-bridge](https://github.com/Afloat16/pose-convention-bridge)** `★ 2` · Converts rigid camera poses between OpenCV, OpenGL and world-to-camera conventions.
 
 <sub><a href="#contents">back to contents</a></sub>
@@ -712,9 +712,9 @@ Models that watch and explain video.
 - **[MovieChat](https://github.com/wenhaochai/MovieChat)** `★ 713` · CVPR 2024 model for long video understanding that uses sparse memory.
 - **[vidi](https://github.com/bytedance/vidi)** `★ 664` · Large multimodal models for video understanding and editing.
 - **[Video-XL](https://github.com/VectorSpaceLab/Video-XL)** `★ 632` · Video understanding models for hour-long videos.
-- **[tarsier](https://github.com/bytedance/tarsier)** `★ 557` · Family of large video-language models that generate detailed video descriptions.
+- **[tarsier](https://github.com/bytedance/tarsier)** `★ 558` · Family of large video-language models that generate detailed video descriptions.
 - **[Awesome-Streaming-Video-Understanding](https://github.com/sotayang/Awesome-Streaming-Video-Understanding)** `★ 520` · Papers, code and datasets on streaming and online video understanding.
-- **[DeepVideoDiscovery](https://github.com/microsoft/DeepVideoDiscovery)** `★ 433` · Deep-research-style agent that answers questions about extra-long videos.
+- **[DeepVideoDiscovery](https://github.com/microsoft/DeepVideoDiscovery)** `★ 432` · Deep-research-style agent that answers questions about extra-long videos.
 - **[TimeChat](https://github.com/RenShuhuai-Andy/TimeChat)** `★ 431` · Time-sensitive multimodal LLM for long video understanding (CVPR 2024).
 - **[videoprism](https://github.com/google-deepmind/videoprism)** `★ 404` · Foundational visual encoder from Google for video understanding.
 - **[MotionLLM](https://github.com/IDEA-Research/MotionLLM)** `★ 393` · Multimodal model that understands human behavior from motion and video.
@@ -745,7 +745,6 @@ Models that watch and explain video.
 - **[tvnet](https://github.com/LijieFan/tvnet)** `★ 290` · CVPR 2018 code for end-to-end learning of motion representation for video understanding.
 - **[TAdaConv](https://github.com/alibaba-mmai-research/TAdaConv)** `★ 247` · ICLR 2022 code for temporally-adaptive convolutions for video understanding.
 - **[awesome-video-understanding](https://github.com/sujiongming/awesome-video-understanding)** `★ 144` · Curated list on video classification, action recognition and video datasets.
-- **[VideoLT](https://github.com/17Skye17/VideoLT)** `★ 35` · Official code and dataset for large-scale long-tailed video recognition (ICCV 2021).
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -764,16 +763,16 @@ AI that moves in the physical world.
 - **[ai2thor](https://github.com/allenai/ai2thor)** `★ 1.9k` · Unity-based simulator for training embodied AI agents in interactive indoor scenes.
 - **[ASE](https://github.com/nv-tlabs/ASE)** `★ 1.1k` · Adversarial skill embeddings for training reusable controllers for simulated characters.
 - **[Everything-LLMs-And-Robotics](https://github.com/jrin771/Everything-LLMs-And-Robotics)** `★ 852` · Resource collection on combining LLMs and robotics.
-- **[HoloMotion](https://github.com/HorizonRobotics/HoloMotion)** `★ 809` · Provides a foundation model for whole-body humanoid control and motion tracking.
-- **[BYU-PCCL/holodeck](https://github.com/BYU-PCCL/holodeck)** `★ 597` · High-fidelity Unreal Engine simulator for reinforcement learning and robotics research.
+- **[HoloMotion](https://github.com/HorizonRobotics/HoloMotion)** `★ 810` · Provides a foundation model for whole-body humanoid control and motion tracking.
+- **[BYU-PCCL/holodeck](https://github.com/BYU-PCCL/holodeck)** `★ 598` · High-fidelity Unreal Engine simulator for reinforcement learning and robotics research.
 - **[allenai/Holodeck](https://github.com/allenai/Holodeck)** `★ 587` · Language-guided generation of 3D embodied AI environments from text for simulation research.
-- **[embodied-first-exam](https://github.com/mll-lab-nu/embodied-first-exam)** `★ 383` · Benchmark that tests code agents on frozen robot tasks drawn from many benchmark suites.
+- **[embodied-first-exam](https://github.com/mll-lab-nu/embodied-first-exam)** `★ 385` · Benchmark that tests code agents on frozen robot tasks drawn from many benchmark suites.
 - **[jev-drone](https://github.com/RomanSlack/jev-drone)** `★ 309` · Camera-only autonomous drone in MuJoCo with a small TypeSafe Jev judgment model in the loop.
 - **[cosmos-data-factory](https://github.com/NVIDIA/cosmos-data-factory)** `★ 110` · Provides workflows that generate synthetic training data for physical AI and robotics models.
 
 ### Self-driving and driver assistance
 
-- **[openpilot](https://github.com/commaai/openpilot)** `★ 66.8k` · **Top pick.** Operating system for robotics that upgrades driver assistance on 300+ supported cars.
+- **[openpilot](https://github.com/commaai/openpilot)** `★ 66.9k` · **Top pick.** Operating system for robotics that upgrades driver assistance on 300+ supported cars.
 - **[carla](https://github.com/carla-simulator/carla)** `★ 14.9k` · Open-source simulator for autonomous driving research.
 - **[donkeycar](https://github.com/autorope/donkeycar)** `★ 3.6k` · Open source hardware and software platform for building a small-scale self-driving car.
 - **[AutoRCCar](https://github.com/hamuchiwa/AutoRCCar)** `★ 3.3k` · RC car that drives itself using OpenCV and a neural network in Python.
@@ -817,9 +816,9 @@ Classic ML, probability and the courses behind modern AI.
 - **[awesome-text-summarization](https://github.com/icoxfog417/awesome-text-summarization)** `★ 1.3k` · Guide to tackling text summarization.
 - **[contextualized-topic-models](https://github.com/MilaNLProc/contextualized-topic-models)** `★ 1.3k` · Python package that combines BERT embeddings with topic models for topic modeling.
 - **[classifier](https://github.com/cardmagic/classifier)** `★ 750` · Ruby library for Bayesian and latent semantic indexing text classification.
-- **[cadence](https://github.com/muellerberndt/cadence)** `★ 688` · Brain-inspired system that learns from live experience through perception, memory and plasticity.
-- **[awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets)** `★ 667` · Curated list of public industrial datasets for machine learning and time series.
-- **[structured-data-models](https://github.com/NVIDIA/structured-data-models)** `★ 612` · Foundation models for structured data.
+- **[cadence](https://github.com/muellerberndt/cadence)** `★ 689` · Brain-inspired system that learns from live experience through perception, memory and plasticity.
+- **[awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets)** `★ 668` · Curated list of public industrial datasets for machine learning and time series.
+- **[structured-data-models](https://github.com/NVIDIA/structured-data-models)** `★ 613` · Foundation models for structured data.
 - **[content-engine](https://github.com/groveco/content-engine)** `★ 540` · Simple content-based recommendation engine for learning and real-world use.
 - **[ai-research-keyphrase-extraction](https://github.com/swisscom/ai-research-keyphrase-extraction)** `★ 443` · EmbedRank: unsupervised keyphrase extraction with sentence embeddings.
 - **[Awesome-LLM-Anomaly-OOD-Detection](https://github.com/rux001/Awesome-LLM-Anomaly-OOD-Detection)** `★ 132` · Paper list on large language models for anomaly and out-of-distribution detection.
@@ -830,16 +829,16 @@ Classic ML, probability and the courses behind modern AI.
 - **[pymc](https://github.com/pymc-devs/pymc)** `★ 9.9k` · **Top pick.** Bayesian modeling and probabilistic programming in Python.
 - **[Probabilistic-Programming-and-Bayesian-Methods-for-Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)** `★ 28.2k` · Book-length notebooks introducing Bayesian methods and probabilistic programming with PyMC.
 - **[pyro](https://github.com/pyro-ppl/pyro)** `★ 9.1k` · Deep universal probabilistic programming with Python and PyTorch.
-- **[BayesianOptimization](https://github.com/bayesian-optimization/BayesianOptimization)** `★ 8.8k` · Python implementation of global optimization with Gaussian processes.
+- **[BayesianOptimization](https://github.com/bayesian-optimization/BayesianOptimization)** `★ 8.7k` · Python implementation of global optimization with Gaussian processes.
 - **[gpytorch](https://github.com/cornellius-gp/gpytorch)** `★ 4k` · Efficient Gaussian process implementation in PyTorch.
 - **[botorch](https://github.com/meta-pytorch/botorch)** `★ 3.7k` · Bayesian optimization library built on PyTorch.
 - **[HEBO](https://github.com/huawei-noah/HEBO)** `★ 2.8k` · Bayesian optimisation and reinforcement learning library from Huawei Noah's Ark Lab.
 - **[stan](https://github.com/stan-dev/stan)** `★ 2.8k` · Probabilistic programming system for Bayesian modeling and inference.
 - **[Turing.jl](https://github.com/TuringLang/Turing.jl)** `★ 2.3k` · Bayesian inference with probabilistic programming in Julia.
 - **[GPy](https://github.com/SheffieldML/GPy)** `★ 2.2k` · Gaussian processes framework in Python.
+- **[meridian](https://github.com/google/meridian)** `★ 2k` · Marketing mix modeling framework that advertisers can run in-house.
 - **[GPflow](https://github.com/GPflow/GPflow)** `★ 1.9k` · Gaussian process library built on TensorFlow.
 - **[arviz](https://github.com/arviz-devs/arviz)** `★ 1.9k` · Python library for exploratory analysis of Bayesian models.
-- **[meridian](https://github.com/google/meridian)** `★ 1.7k` · Marketing mix modeling framework that advertisers can run in-house.
 - **[PyTorch-BayesianCNN](https://github.com/kumar-shridhar/PyTorch-BayesianCNN)** `★ 1.6k` · Bayesian convolutional neural network with variational inference in PyTorch.
 - **[Spearmint](https://github.com/HIPS/Spearmint)** `★ 1.6k` · Bayesian optimization codebase.
 - **[brms](https://github.com/paul-buerkner/brms)** `★ 1.4k` · R package for Bayesian generalized multivariate non-linear multilevel models using Stan.
@@ -850,7 +849,7 @@ Classic ML, probability and the courses behind modern AI.
 ### ML and data science courses
 
 - **[ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners)** `★ 93.1k` · **Top pick.** 12-week, 26-lesson course on classic machine learning for beginners.
-- **[AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)** `★ 72.2k` · 12-week, 24-lesson beginner course on AI, from deep learning to computer vision.
+- **[AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)** `★ 72.3k` · 12-week, 24-lesson beginner course on AI, from deep learning to computer vision.
 - **[annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations)** `★ 67.9k` · 60+ deep learning paper implementations with side-by-side notes, including transformers.
 - **[Data-Science-For-Beginners](https://github.com/microsoft/Data-Science-For-Beginners)** `★ 38.5k` · 10-week, 20-lesson beginner course on data science.
 - **[ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch)** `★ 33.6k` · Bare-bones NumPy implementations of machine learning models and algorithms.
@@ -882,18 +881,18 @@ Classic ML, probability and the courses behind modern AI.
 - **[awesome-active-learning](https://github.com/SupeRuier/awesome-active-learning)** `★ 1k` · Curated list of resources on active learning.
 - **[aifh](https://github.com/jeffheaton/aifh)** `★ 971` · Code for the Artificial Intelligence for Humans book series.
 - **[you-dont-need-a-bigger-boat](https://github.com/jacopotagliabue/you-dont-need-a-bigger-boat)** `★ 876` · End-to-end intent prediction example built with Metaflow and other ML tools.
-- **[build-your-own-x-machine-learning](https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning)** `★ 842` · Guide that teaches machine learning by building everything from scratch.
+- **[build-your-own-x-machine-learning](https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning)** `★ 843` · Guide that teaches machine learning by building everything from scratch.
 - **[r_tips](https://github.com/erikaduan/r_tips)** `★ 808` · Programming tips in R for data cleaning, visualisation, statistical modelling and machine learning.
 - **[bayesian-stats-modelling-tutorial](https://github.com/ericmjl/bayesian-stats-modelling-tutorial)** `★ 677` · Tutorial on Bayesian statistical modelling with numpy and PyMC3.
 - **[learn-world-model](https://github.com/datawhalechina/learn-world-model)** `★ 527` · Self-teaching tutorial on world models.
 - **[The-GAN-World](https://github.com/savan77/The-GAN-World)** `★ 248` · Collection of resources about generative adversarial networks.
-- **[Token-Print](https://github.com/Sudharsanselvaraj/Token-Print)** `★ 234` · Interactive 3D visualizer for transformer architectures, tensors and live LLM inference.
+- **[Token-Print](https://github.com/Sudharsanselvaraj/Token-Print)** `★ 235` · Interactive 3D visualizer for transformer architectures, tensors and live LLM inference.
 
 <sub><a href="#contents">back to contents</a></sub>
 
 ## The Wellux awesome family
 
-Every list comes from the same 7,513 starred repos, sorted by the job they do. Each repo has exactly one home.
+Every list comes from the same 7,512 starred repos, sorted by the job they do. Each repo has exactly one home.
 
 | List | What is inside | Repos |
 |:---|:---|---:|
@@ -903,7 +902,7 @@ Every list comes from the same 7,513 starred repos, sorted by the job they do. E
 | **[awesome-mcp-connectors](https://github.com/Wellux/awesome-mcp-connectors)** | MCP servers, gateways, connectors, agent CLIs, browser and computer use and web data that give agents hands. | 276 |
 | **[awesome-agent-memory](https://github.com/Wellux/awesome-agent-memory)** | Memory layers, RAG, vector search, document parsing, second brains and research agents, so agents stop forgetting. | 317 |
 | **[awesome-agent-engineering](https://github.com/Wellux/awesome-agent-engineering)** | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 430 |
-| **awesome-ai-models** (you are here) | Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics. | 634 |
+| **awesome-ai-models** (you are here) | Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics. | 633 |
 | **[awesome-ai-creator-stack](https://github.com/Wellux/awesome-ai-creator-stack)** | Open-source AI tools and agent skills for creators: voice, video, motion, images, 3D, design, slides and writing. | 476 |
 | **[awesome-ai-at-work](https://github.com/Wellux/awesome-ai-at-work)** | AI agents, apps and skills for real work: research, finance, marketing, sales, office, data, careers and industries. | 240 |
 
@@ -917,7 +916,7 @@ Every list comes from the same 7,513 starred repos, sorted by the job they do. E
 4. Inside a section: top picks first, then by stars.
 5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
-Star counts as of 2026-12-27. 21 archived repos are left out.
+Star counts as of 2026-12-28. 21 archived repos are left out.
 
 ## Contribute
 
